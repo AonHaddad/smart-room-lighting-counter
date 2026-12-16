@@ -289,7 +289,7 @@ PASSAGE IGNORED: turned back before entering
 | Level | v1.0.0 (presentation) | v1.1.0 (improved) |
 |---|---|---|
 | Physical prototype | ✅ Demonstrated working at the course presentation | ⏳ Not yet tested on hardware |
-| AVR compile | ✅ Compiled and uploaded for the presentation | ⏳ Pending |
+| AVR compile (`arduino:avr:uno`) | ✅ Compiled and uploaded for the presentation | ✅ Compiles with zero sketch warnings: 13,592 B flash (42 %), 667 B RAM (32 %) |
 | Host logic simulation ([`test/`](test)) | 18/23 scenarios. The 5 failures are the issues fixed in v1.1.0 | ✅ 24/24 scenarios |
 
 The **host simulation** compiles the sketch on a PC against mock Arduino and LCD

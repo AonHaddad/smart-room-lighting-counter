@@ -20,7 +20,8 @@ The same scenarios run against both firmware versions:
 - ❌ They do **not** model electrical behaviour, real sensor noise, the ATmega328P's
   timing, I2C, or the physical prototype. Passing here is not a hardware test.
   See [`docs/testing.md`](../docs/testing.md) for the hardware test checklist.
-- ❌ They do not compile for the AVR target. Use the Arduino IDE or `arduino-cli` for that.
+- ❌ They do not compile for the AVR target. Use the Arduino IDE or `arduino-cli` for that
+  (both firmware versions compile for `arduino:avr:uno`; see [`docs/testing.md`](../docs/testing.md)).
 
 ## Running
 

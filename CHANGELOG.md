@@ -9,9 +9,10 @@ A post-presentation review of the v1.0.0 firmware. The pin map, sensor
 arrangement, timing constants and overall behaviour are **unchanged**. The full
 reasoning for each change is in [`docs/code-review.md`](docs/code-review.md).
 
-> **Verification status:** v1.1.0 compiles for the host and passes 24/24 logic
-> scenarios in the simulation harness ([`test/`](test)). It has **not yet been
-> compiled for the AVR target or tested on the physical prototype.** See
+> **Verification status:** v1.1.0 compiles for the Arduino Uno with zero sketch
+> warnings (`arduino-cli`, AVR core 1.8.8, `--warnings all`: 13,592 B flash, 667 B RAM).
+> It passes 24/24 logic scenarios in the host simulation harness ([`test/`](test)).
+> It has **not yet been tested on the physical prototype.** See
 > [`docs/testing.md`](docs/testing.md).
 
 ### Fixed

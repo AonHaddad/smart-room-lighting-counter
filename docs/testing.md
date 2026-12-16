@@ -7,7 +7,7 @@ that the hardware works.
 | Level | v1.0.0 presentation firmware | v1.1.0 improved firmware |
 |---|---|---|
 | **Physical prototype** | Demonstrated working at the course presentation (Nov 2026) | ⏳ **Not yet tested on hardware** |
-| **AVR compile** (Arduino IDE / `arduino-cli`, board `arduino:avr:uno`) | Compiled and uploaded for the presentation | ⏳ Not yet compiled for the AVR target |
+| **AVR compile** (`arduino-cli` 1.6.0, AVR core 1.8.8, hd44780 1.3.2, `--warnings all`, 2026-12-16) | ✅ Compiles, 0 sketch warnings: 12,452 B flash (38 %), 629 B RAM (30 %) | ✅ Compiles, 0 sketch warnings: 13,592 B flash (42 %), 667 B RAM (32 %) |
 | **Host logic simulation** ([`test/`](../test)) | 18 / 23 scenarios pass. The 5 failures are the known issues fixed in v1.1.0 | ✅ 24 / 24 scenarios pass (MSVC 19.29, `/W4`, 2026-12-16) |
 
 No accuracy figures, detection rates or energy-saving numbers have been measured.
