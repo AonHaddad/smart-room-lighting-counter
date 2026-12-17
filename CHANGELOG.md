@@ -5,7 +5,7 @@ All notable changes to the firmware are documented here. The project uses
 
 ## [1.1.0] - 2026-12-16 — Improved firmware (`firmware/smart_room/`)
 
-A post-presentation review of the v1.0.0 firmware. The pin map, sensor
+An AI-assisted (Claude) post-presentation review of the v1.0.0 firmware, which I wrote for the course. The pin map, sensor
 arrangement, timing constants and overall behaviour are **unchanged**. The full
 reasoning for each change is in [`docs/code-review.md`](docs/code-review.md).
 

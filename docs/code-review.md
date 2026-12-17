@@ -2,7 +2,7 @@
 
 This is a review of the presentation firmware
 ([`presentation_code.ino`](../firmware/original/presentation_code/presentation_code.ino))
-after the course demo. Each question gives a verdict and says how it was checked:
+after the course demo, carried out with AI assistance (Claude). Each question gives a verdict and says how it was checked:
 
 - **Simulated:** reproduced by a scenario in the host test harness ([`test/`](../test)).
 - **Reviewed:** established by reading the code or library source. No test.

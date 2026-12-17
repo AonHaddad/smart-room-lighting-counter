@@ -371,13 +371,19 @@ smart-room-lighting-counter/
 
 **Aon Haddad**, Computer Engineering, University of Sharjah ·
 [GitHub](https://github.com/AonHaddad) ·
-[LinkedIn](https://www.linkedin.com/in/aon-haddad-149b38326/)
+[LinkedIn](https://www.linkedin.com/in/aonhaddad/)
 
 The project was originally developed for the **Embedded Systems Design** course at
 the **University of Sharjah** and completed in **November 2026**. I implemented the
 system myself: firmware, hardware integration, circuit assembly, troubleshooting and
-testing of the physical prototype. The v1.1.0 firmware and the documentation in this
-repository were produced after the course, as a review and refinement of that work.
+testing of the physical prototype. That original code is kept unchanged in
+[`firmware/original/`](firmware/original/presentation_code/presentation_code.ino).
+
+The v1.1.0 firmware, the host-side tests and the documentation in this repository
+were produced after the course with AI assistance (Claude), as a review and
+refinement of my original work. I directed the review and checked the results.
+v1.1.0 compiles for the Arduino Uno and passes the host-side tests, but it has
+not yet been tested on the physical prototype.
 
 ## License
 
